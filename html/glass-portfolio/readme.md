@@ -61,4 +61,4 @@ Contact email can be found via [GitHub](https://gist.github.com/morganbanet) pro
 
 ## Acknowledgements
 
-The design is a clone from [Louis Barranqueiro's Tranquilpeak Theme](https://github.com/LouisBarranqueiro/hexo-theme-tranquilpeak).
+The design is based on [Louis Barranqueiro's Tranquilpeak Theme](https://github.com/LouisBarranqueiro/hexo-theme-tranquilpeak).
