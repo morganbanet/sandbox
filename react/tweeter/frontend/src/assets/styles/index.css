@@ -1,0 +1,1729 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --theme-color: #2f80ed;
+  --background-color: #f2f2f2;
+
+  --primary-font: Poppins, sans-serif;
+  --secondary-font: Noto Sans, sans-serif;
+  --font-color: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--primary-font);
+  background-color: var(--background-color);
+}
+
+/* ----------------------------------------------------------- navbar */
+.navbar-container {
+  width: 100%;
+  height: 4.26931rem;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: center;
+  background-color: #fff;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+}
+
+.navbar-inner {
+  width: 100%;
+  height: 100%;
+  max-height: 4.26931rem;
+  max-width: 81rem;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+}
+
+.site-logo {
+  display: flex;
+  align-items: flex-end;
+  color: var(--font-color);
+  font-family: var(--primary-font);
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.03938rem;
+  text-decoration: none;
+}
+
+.site-logo > img {
+  width: 2.5625rem;
+  height: 1.80769rem;
+  flex-shrink: 0;
+}
+
+.site-logo > span {
+  margin-left: 0.91rem;
+}
+
+.nav-tabs {
+  display: none;
+}
+
+.current-user {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.current-user > img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: #c4c4c4;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.current-user > span {
+  display: none;
+}
+
+.fa-caret-down {
+  display: none;
+}
+
+/* ---------------------------------------------------- navbar mobile */
+.mobile-nav-container {
+  width: 100%;
+  height: 4.26931rem;
+  padding: 0 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+}
+
+.mobile-nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-nav-inner > a {
+  width: 7.5rem;
+  height: 2.57306rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #828282;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.mobile-nav-inner > a.active {
+  color: var(--theme-color);
+}
+
+.mobile-nav-inner > a.active > div {
+  width: 5rem;
+  height: 0.1875rem;
+  background-color: var(--theme-color);
+  border-radius: 0.5rem 0.5rem 0rem 0rem;
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+}
+
+.fa-house,
+.fa-compass,
+.fa-bookmark {
+  font-size: 1.2rem;
+}
+
+/* -------------------------------------------------- navbar dropdown */
+.nav-dropdown {
+  padding: 0.95rem 0.87rem;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  right: 0;
+  top: 4.6887rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  cursor: default;
+  z-index: 1;
+}
+
+.menu-items {
+  border-bottom: 0.0625rem solid #e0e0e0;
+}
+
+.menu-items > div,
+.menu-logout > div {
+  width: 10.25738rem;
+  height: 2.44694rem;
+  padding: 0 0.73rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.menu-items > div:last-of-type {
+  margin-bottom: 0.66rem;
+}
+
+.menu-logout {
+  margin-top: 0.66rem;
+}
+
+.menu-items > div > div {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.menu-items > div > div > i,
+.menu-logout > div > div > i {
+  font-size: 1rem;
+}
+
+.menu-items > div > a,
+.menu-logout > div > a {
+  width: 100%;
+  margin-left: 0.63rem;
+  color: #4f4f4f;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  text-decoration: none;
+  user-select: none;
+}
+
+.menu-logout > div > a,
+.fa-solid.fa-arrow-right-from-bracket {
+  color: #eb5757;
+}
+
+.fa-solid.fa-user-group {
+  font-size: 0.8rem;
+}
+
+/* ------------------------------------------------------ home screen */
+.screens {
+  margin-top: 0.92rem;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.56rem;
+}
+
+main {
+  width: 100%;
+  max-width: 46.5625rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+main > section {
+  width: 100%;
+}
+
+.screens > section {
+  display: none;
+}
+
+/* ------------------------------------------------------- tweet form */
+.post-tweet-container {
+  width: 100%;
+  padding: 0.68rem 0.87rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+}
+
+.post-tweet-container > div > h2 {
+  margin: 0 0 0.46rem 0;
+  color: #4f4f4f;
+  font-family: var(--primary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.post-tweet-container > div {
+  margin-bottom: 0.54rem;
+  border-bottom: 0.0625rem solid #f2f2f2;
+}
+
+.tweet-form .input-area {
+  margin-bottom: 1.2rem;
+  display: flex;
+}
+
+.tweet-form .input-area > div > img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background: #c4c4c4;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tweet-form .preview {
+  width: 100%;
+  margin-left: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.tweet-form .preview textarea {
+  width: 100%;
+  padding-top: 0.56rem;
+  border: none;
+  font-family: var(--secondary-font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.035rem;
+  outline: none;
+  resize: none;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow: hidden;
+}
+
+.tweet-form .preview textarea::placeholder {
+  color: #bdbdbd;
+}
+
+.tweet-form .image-container {
+  width: 100%;
+  position: relative;
+}
+
+.tweet-form .image-container img {
+  width: 100%;
+  margin-top: 0.87rem;
+  border-radius: 0.5rem;
+  background-color: lightgray 50%;
+  display: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tweet-form .material-symbols-outlined.cancel {
+  font-size: 1.5rem;
+  color: rgba(118, 118, 118, 0.6);
+  display: none;
+  cursor: pointer;
+  position: absolute;
+  right: 0.6rem;
+  top: calc(0.87rem + 0.6rem);
+  mix-blend-mode: exclusion;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 40;
+}
+
+.tweet-form .form-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.tweet-form .form-control > div {
+  margin-left: 0;
+  display: flex;
+}
+
+.tweet-form .form-control input[type='file'] {
+  display: none;
+}
+
+.tweet-form .form-control > div > label {
+  display: flex;
+  align-items: center;
+}
+
+.tweet-form .privacy {
+  margin-left: 0.65rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.tweet-form .privacy > p {
+  margin: 0 0 0 0.34rem;
+  color: var(--theme-color);
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  user-select: none;
+}
+
+.material-symbols-outlined.image,
+.material-symbols-outlined.public {
+  color: var(--theme-color);
+  font-size: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.form-control button {
+  width: 5.0625rem;
+  height: 2rem;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: var(--theme-color);
+  cursor: pointer;
+  color: #fff;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+button:disabled {
+  opacity: 0.8;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------------------------------------------- tweet form dropdown */
+.tweet-form-dropdown {
+  padding: 0.57rem 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  position: absolute;
+  cursor: default;
+  top: calc(1.93rem + 0.5rem);
+}
+
+.privacy-items > div {
+  width: 13.12144rem;
+  height: 2.44694rem;
+  padding: 0 0.73rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 0.5rem;
+}
+
+.privacy-items > div:hover {
+  background: #f2f2f2;
+}
+
+.privacy-items > div > p {
+  width: 5.9375rem;
+  height: 1rem;
+  color: #4f4f4f;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.privacy-items > div > div {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.privacy-items span {
+  color: var(--font-color);
+  font-size: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.tweet-form-dropdown .heading {
+  margin: 0 0 0.08rem 0;
+  color: #4f4f4f;
+  font-family: var(--primary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  pointer-events: none;
+}
+
+.tweet-form-dropdown .subheading {
+  margin: 0 0 0.95rem 0;
+  color: #828282;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------ tweet */
+/* infiniteScroll component (library) has two divs */
+.tweets {
+  width: 100%;
+}
+
+.tweets > div {
+  width: 100%;
+}
+
+.tweets > div > div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tweet-container-inner {
+  width: 100%;
+  padding: 0.68rem 0.87rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+}
+
+.retweet-info {
+  margin-bottom: 0.67rem;
+  display: flex;
+  align-items: center;
+}
+
+.retweet-info > a {
+  margin: 0 0 0 0.5rem;
+  color: #828282;
+  font-family: var(--secondary-font);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.03063rem;
+  text-decoration: none;
+}
+
+.retweet-info > span {
+  font-size: 1.35rem;
+  color: #828282;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  user-select: none;
+}
+
+.tweet-header {
+  margin-bottom: 1.31rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.user-info {
+  display: flex;
+  gap: 1.09rem;
+}
+
+.tweet-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.tweet-avatar > a > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  background: #c4c4c4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tweet-user-date {
+  display: flex;
+  flex-direction: column;
+}
+
+.tweet-user-date > a {
+  margin: 0 0 0.12rem 0;
+  color: #000;
+  font-family: var(--primary-font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.035rem;
+  text-decoration: none;
+}
+
+.tweet-user-date > span {
+  color: #bdbdbd;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.tweet-body > p,
+.tweet-body .hashtag {
+  margin: 0 0 0.87rem 0;
+  color: #4f4f4f;
+  font-family: var(--secondary-font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.035rem;
+  text-decoration: none;
+}
+
+.tweet-body .hashtag {
+  color: var(--theme-color);
+  text-decoration: none;
+}
+
+.tweet-image {
+  width: 100%;
+  height: 100%;
+}
+
+.tweet-image > img {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 0.88rem;
+  border-radius: 0.5rem;
+  background: lightgray 50%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tweet-stats {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.tweet-stats > span {
+  margin-bottom: 0.41rem;
+  color: #bdbdbd;
+  font-family: var(--primary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  cursor: pointer;
+}
+
+.tweet-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0rem;
+  padding: 0.31rem 0;
+  border-top: 1px solid #f2f2f2;
+}
+
+.tweet-controls > div {
+  width: 4.07294rem;
+  height: 2.57306rem;
+  border-radius: 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.tweet-controls > div:hover {
+  background: #f2f2f2;
+}
+
+.tweet-controls > div > span {
+  width: 1rem;
+  height: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4f4f4f;
+  user-select: none;
+}
+
+.tweet-controls .sync {
+  border-radius: 50%;
+  transform: rotate(-45deg);
+}
+
+.tweet-controls > div > p {
+  display: none;
+  user-select: none;
+}
+
+.tweet-controls .liked > span,
+.tweet-controls .liked > p {
+  color: #eb5757;
+}
+
+.tweet-controls .retweeted > span,
+.tweet-controls .retweeted > p {
+  color: #27ae60;
+}
+
+.tweet-controls .bookmarked > span,
+.tweet-controls .bookmarked > p {
+  color: #2d9cdb;
+}
+
+/* ----------------------------------------------------- comment form */
+.comment-form {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.09rem;
+}
+
+.comment-form > div {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+}
+
+.comment-form > div > img {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #c4c4c4;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  object-position: center;
+  user-select: none;
+}
+
+.comment-form > form {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.comment-form > form > input {
+  width: 100%;
+  height: 2.5rem;
+  padding: 0 2.75rem 0 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #f2f2f2;
+  background: #fafafa;
+  outline: none;
+  font-family: var(--secondary-font);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.03063rem;
+}
+
+.comment-form > form > input::placeholder {
+  color: #bdbdbd;
+}
+
+.comment-form .custom-upload-comment {
+  position: absolute;
+  right: 0.75rem;
+  top: 0.62rem;
+}
+
+.comment-form .custom-upload-comment > span {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  color: #bdbdbd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+.comment-form > form > input[type='file'] {
+  display: none;
+}
+
+.comment-form .image-container {
+  width: 100%;
+  position: relative;
+}
+
+.comment-form .image-container img {
+  width: 100%;
+  margin-top: 0.87rem;
+  border-radius: 0.5rem;
+  background-color: lightgray 50%;
+  display: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.comment-form .material-symbols-outlined.cancel {
+  font-size: 1.5rem;
+  color: rgba(118, 118, 118, 0.6);
+  display: none;
+  cursor: pointer;
+  position: absolute;
+  right: 0.6rem;
+  top: calc(0.87rem + 0.6rem);
+  mix-blend-mode: exclusion;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 40;
+}
+
+/* ---------------------------------------------------------- comment */
+.comment-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  user-select: none;
+}
+
+.comment-avatar > a > img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background: #c4c4c4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.tweet-comment {
+  width: 100%;
+  margin: 1.28rem 0 1.15rem 0;
+  display: flex;
+  gap: 0.68rem;
+}
+
+.tweet-comment:last-of-type {
+  margin-bottom: 0;
+}
+
+.comment-area {
+  width: 100%;
+  max-width: calc(100% - 3.18rem);
+}
+
+.comment-container {
+  width: 100%;
+  margin-bottom: 0.17rem;
+  padding: 0.54rem 0.94rem 1.13rem 0.94rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5rem;
+  background: #fafafa;
+}
+
+.comment-header {
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.comment-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.comment-info > a {
+  margin: 0 0 0.12rem 0;
+  color: #000;
+  font-family: var(--primary-font);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.03063rem;
+  text-decoration: none;
+}
+
+.comment-info > span {
+  color: #bdbdbd;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.comment-container > p,
+.comment-container .hashtag {
+  width: 100%;
+  max-width: 544.148px;
+  margin: 0;
+  color: #4f4f4f;
+  font-family: var(--secondary-font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.035rem;
+  word-wrap: break-word;
+  text-decoration: none;
+}
+
+.comment-container .hashtag {
+  color: var(--theme-color);
+  text-decoration: none;
+}
+
+.comment-image {
+  width: 100%;
+  height: 100%;
+}
+
+.comment-image > img {
+  width: 100%;
+  height: 100%;
+  margin-top: 0.88rem;
+  border-radius: 0.5rem;
+  background: lightgray 50%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.comment-controls {
+  display: flex;
+  justify-content: space-between;
+}
+
+.comment-controls-left {
+  display: flex;
+  align-items: center;
+  gap: 0.41rem;
+}
+
+.comment-controls-left .liked,
+.comment-controls-left .uninteracted {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.comment-controls-left .like-info {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.comment-controls > span,
+.comment-controls-left .uninteracted > p,
+.comment-controls-left .liked > p,
+.comment-controls-left .like-info > span {
+  margin: 0;
+  color: #bdbdbd;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  cursor: pointer;
+}
+
+.comment-controls-left .uninteracted > span,
+.comment-controls-left .liked > span {
+  font-size: 0.9rem;
+  color: #bdbdbd;
+  display: flex;
+}
+
+.comment-controls-left .liked > p,
+.comment-controls-left .liked > span {
+  color: #eb5757;
+}
+
+.comments .comment-controls > span {
+  display: none;
+}
+
+.comments:last-of-type .comment-controls > span {
+  display: inline;
+}
+
+/* ----------------------------------------- tweet & comment dropdown */
+.tweet-menu,
+.comment-menu {
+  position: relative;
+}
+
+.tweet-menu > span,
+.comment-menu > span {
+  color: #bdbdbd;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tweet-dropdown,
+.comment-dropdown {
+  padding: 0.57rem 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  position: absolute;
+  cursor: default;
+  top: 1.95rem;
+  right: 0;
+}
+
+.tweet-dropdown > div,
+.comment-dropdown > div {
+  max-width: 10.7469rem;
+  height: 2.44694rem;
+  padding: 0 0.73rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 0.5rem;
+}
+
+.tweet-dropdown > div:hover,
+.comment-dropdown > div:hover {
+  background: #f2f2f2;
+}
+
+.tweet-dropdown > div > p,
+.comment-dropdown > div > p {
+  width: 5.9375rem;
+  height: 1rem;
+  color: #4f4f4f;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.tweet-dropdown > div > div,
+.comment-dropdown > div > div {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tweet-dropdown span,
+.comment-dropdown span {
+  color: var(--font-color);
+  font-size: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* ------------------------------------------------------------ modal */
+.modal-screen,
+.modal-layer {
+  width: 100%;
+  height: 100%;
+  padding: 3.23rem 0.84rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3;
+  -webkit-transform: translate3d(0, 0, 1px);
+  transform: translate3d(0, 0, 1px);
+}
+
+.modal-screen {
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0);
+}
+
+.modal-layer {
+  z-index: 2;
+}
+
+.modal-container {
+  width: 100%;
+  max-width: 39.75rem;
+  height: 100%;
+  max-height: 40.30144rem;
+  padding: 1.31rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  pointer-events: all;
+}
+
+.modal-container .modal-header {
+  width: 100%;
+  margin-bottom: 0.83rem;
+  padding-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-container h2 {
+  margin: 0;
+  color: #333;
+  font-family: var(--primary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.modal-container .modal-header > span {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.modal-container .items {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.items::-webkit-scrollbar {
+  width: 0.2188rem;
+}
+
+.items::-webkit-scrollbar-thumb {
+  border-radius: 0.75rem;
+  background-color: #959595;
+}
+
+.items > div > div {
+  padding-right: 0.625rem;
+}
+
+.modal-container .item {
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.47rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-container .item:last-of-type {
+  border-bottom: 0px solid #00000000;
+}
+
+.modal-container .item-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.modal-container .item-header .user-details {
+  display: flex;
+  gap: 1.09rem;
+}
+
+.modal-container .item-header .user-details .avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.modal-container .item-header .user-details .avatar > img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background: #c4c4c4;
+  object-position: center;
+  object-fit: cover;
+  user-select: none;
+}
+
+.modal-container .item-header .username-followers {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-container .item-header .username-followers > a {
+  margin: 0;
+  color: #000;
+  font-family: var(--primary-font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.035rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.modal-container .item-header .username-followers > p {
+  margin: 0;
+  color: #828282;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+}
+
+.modal-container .item-header > button {
+  margin: 0;
+  width: 4.9375rem;
+  height: 1.5rem;
+  color: #fff;
+  font-family: var(--secondary-font);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.02625rem;
+  border-radius: 0.25rem;
+  background: #2f80ed;
+  display: flex;
+  gap: 0.25rem;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  user-select: none;
+}
+
+.modal-container .item-header > button > span {
+  font-size: 1rem;
+}
+
+/* design mistake? */
+/* .modal-container .item .bio {
+  width: 12.65706rem;
+} */
+
+.modal-container .item .bio > p {
+  margin: 0;
+  color: #828282;
+  font-family: var(--secondary-font);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.03063rem;
+}
+
+/* ---------------------------------------------------------- spinner */
+.spinner {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* --------------------------------------------------- filter explore */
+.mobile-filters {
+  position: relative;
+}
+
+.filter-explore-container {
+  padding: 1.63rem 1.25rem 1.95rem 1.25rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+}
+
+.filter-explore-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.47rem;
+}
+
+.filter-explore-container ul li {
+  display: flex;
+  align-items: center;
+}
+
+.filter-explore-container ul li a {
+  color: #828282;
+  font-family: var(--primary-font);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.03063rem;
+  text-decoration: none;
+}
+
+.filter-explore-container ul li a.active {
+  color: var(--theme-color);
+}
+
+.filter-explore-container .active-bar {
+  width: 0.1875rem;
+  height: 2rem;
+  background-color: var(--theme-color);
+  border-radius: 0rem 0.25rem 0.25rem 0rem;
+  position: absolute;
+  left: 0;
+}
+
+/* ---------------------------------------------------- media queries */
+@media (min-width: 1140px) {
+  .nav-tabs {
+    display: inline;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    gap: 5rem;
+  }
+
+  .nav-tabs > a {
+    margin-bottom: 1rem;
+    padding: 0.13rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #828282;
+    font-family: var(--primary-font);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.03063rem;
+    text-decoration: none;
+  }
+
+  .nav-tabs > a:first-of-type {
+    margin-left: 0;
+  }
+
+  .nav-tabs > a.active {
+    color: var(--theme-color);
+    font-family: var(--primary-font);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.03063rem;
+  }
+
+  .nav-tabs > a.active > div {
+    width: 5rem;
+    height: 0.1875rem;
+    background-color: var(--theme-color);
+    border-radius: 0.5rem 0.5rem 0rem 0rem;
+    position: absolute;
+    bottom: 0;
+  }
+
+  .current-user > span {
+    margin-left: 0.69rem;
+    color: var(--font-color);
+    font-family: var(--secondary-font);
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: -0.02625rem;
+    display: inline;
+    user-select: none;
+  }
+
+  .fa-caret-down {
+    margin-left: 1.21rem;
+    display: inline;
+  }
+
+  .mobile-nav-container {
+    display: none;
+  }
+
+  .menu-items > div:hover,
+  .menu-logout > div:hover {
+    background: #f2f2f2;
+  }
+
+  .screens {
+    margin-top: 1.62rem;
+  }
+
+  .screens > section {
+    width: 100%;
+    max-width: 19.125rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.38rem;
+  }
+
+  .post-tweet-container {
+    padding: 0.68rem 1.25rem;
+  }
+
+  .tweet-form .form-control {
+    margin-left: 3.25rem;
+  }
+
+  .tweet-form .input-area {
+    margin-bottom: 0.75rem;
+  }
+
+  .trending-container {
+    width: 100%;
+    min-height: 30.98094rem;
+    padding: 0.87rem 1.25rem 2.42rem 1.25rem;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  }
+
+  .trending-container h2 {
+    padding-bottom: 0.5rem;
+    margin: 0 0 1.5rem 0;
+    color: #4f4f4f;
+    font-family: var(--primary-font);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.42px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .trending-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .trending-container ul li {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .trending-container ul li:last-of-type {
+    margin-bottom: 0rem;
+  }
+
+  .trending-container ul li a {
+    color: #333;
+    font-family: var(--secondary-font);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.035rem;
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+  }
+
+  .trending-container ul li span {
+    color: #828282;
+    font-family: var(--secondary-font);
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.02625rem;
+  }
+
+  .suggestions-container {
+    width: 100%;
+    min-height: 32.35619rem;
+    padding: 0.87rem 1.25rem 1.88em 1.25rem;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05);
+  }
+
+  .suggestions-container h2 {
+    padding-bottom: 0.5rem;
+    margin: 0 0 1.5rem 0;
+    color: #4f4f4f;
+    font-family: var(--primary-font);
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.02625rem;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .suggestions-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .suggestions-container ul li {
+    margin-bottom: 1.8rem;
+    padding-bottom: 1.37rem;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .suggestions-container ul li:last-of-type {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0px solid #00000000;
+  }
+
+  .suggestion-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+  }
+
+  .suggestion-header .user-info {
+    display: flex;
+    gap: 1.09rem;
+  }
+
+  .suggestion-header .user-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+  }
+
+  .suggestion-header .user-avatar img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+    user-select: none;
+  }
+
+  .suggestion-header .user-details {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .suggestion-header .user-details a {
+    margin: 0 0 0.3rem 0;
+    color: #000;
+    font-family: var(--primary-font);
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.035rem;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .suggestion-header .user-details span {
+    color: #828282;
+    font-family: var(--secondary-font);
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.02625rem;
+  }
+
+  .suggestion-header button {
+    width: 4.9375rem;
+    height: 1.5rem;
+    border-radius: 0.25rem;
+    background: var(--theme-color);
+    color: #fff;
+    font-family: var(--secondary-font);
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.02625rem;
+    display: flex;
+    gap: 0.25rem;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .suggestion-header .spinner-container {
+    width: 4.9375rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  .suggestion-header .spinner {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .suggestion-header > button > span {
+    font-size: 1rem;
+  }
+
+  .suggestions-container .user-bio {
+    width: 100%;
+  }
+
+  .suggestions-container .user-bio > p {
+    margin: 0 0 1.32rem 0;
+    color: #828282;
+    font-family: var(--secondary-font);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.03063rem;
+  }
+
+  .suggestions-container .user-banner {
+    width: 100%;
+    height: 4.86069rem;
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+
+  .suggestions-container .user-banner img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0.5rem;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .tweet-form .image-container img {
+    margin: 1.19rem 0 0.3rem 0;
+  }
+
+  .tweet-form .material-symbols-outlined.cancel {
+    top: calc(1.19rem + 0.6rem);
+  }
+
+  .tweet-container-inner {
+    padding: 1.31rem 1.25rem;
+  }
+
+  .tweet-header {
+    margin-bottom: 1.37rem;
+  }
+
+  .tweet-body > p {
+    margin: 0 0 1.19rem 0;
+  }
+
+  .tweet-image > img {
+    margin-bottom: 0.75rem;
+  }
+
+  .tweet-stats > span {
+    margin-bottom: 0.5rem;
+  }
+
+  .tweet-controls > div {
+    width: 10.25rem;
+    height: 2.57306rem;
+    gap: 1rem;
+  }
+
+  .tweet-controls > div > p {
+    margin: 0;
+    display: inline;
+    color: #4f4f4f;
+    font-family: var(--secondary-font);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.03063rem;
+  }
+
+  .comment-container {
+    padding: 0.54rem 0.94rem 1.43rem 0.94rem;
+  }
+
+  .comment-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .comment-info > a {
+    margin: 0;
+  }
+
+  .modal-container .modal-header {
+    margin-bottom: 0.73rem;
+  }
+
+  .modal-container {
+    padding: 1.31rem 1.39rem;
+  }
+
+  .modal-container .item .bio {
+    width: 100%;
+  }
+
+  .mobile-filters {
+    display: none;
+  }
+
+  .filter-explore-container {
+    width: 100%;
+    max-width: 19.125rem;
+    position: fixed;
+    top: 2.07;
+  }
+}

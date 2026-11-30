@@ -1,0 +1,4 @@
+.vscode/
+
+# Holds the TMDB API key
+jscript/config.js

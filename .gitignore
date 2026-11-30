@@ -26,3 +26,12 @@ dist-ssr
 my_env/
 __pycache__/
 *.sqlite3
+
+# Compiled binaries and build output
+*.exe
+*.obj
+*.o
+cmake-build-*/
+
+# Browser profile that Puppeteer creates when it runs
+puppeteer/puppeteer-tutorial/tmp/
