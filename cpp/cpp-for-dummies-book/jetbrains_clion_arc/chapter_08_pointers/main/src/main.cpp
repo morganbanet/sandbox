@@ -16,7 +16,7 @@ int main() {
     int *ptr = &number_of_potholes;
 
     // change a variable by pointer
-    // pre-appending an asterisk is known as 'de-referencing' the pointer
+    // pre-appending with an asterisk is known as 'de-referencing' the pointer
     *ptr = 6087;
 
     // we can see number_of_potholes is changed by updating via the pointer
